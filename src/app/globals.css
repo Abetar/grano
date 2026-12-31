@@ -39,6 +39,6 @@ header{animation:grano-enter .9s cubic-bezier(.22,1,.36,1) .1s both}
 .contact-grain{width:27px;height:32px;fill:#c5ab76;transform:rotate(16deg)}
 .contact-grain path:last-child{fill:none;stroke:#231d16;stroke-width:2;stroke-linecap:round}
 .floating-contact>span{font-size:13px;line-height:1.4}.floating-contact>span>span{display:block;font-size:10px;color:#c5b496}
-@media(max-width:650px){.selection{padding-right:42px}.autoplay-toggle{width:34px;height:34px}.floating-contact{right:14px;bottom:max(14px,env(safe-area-inset-bottom));padding:12px;border-radius:50%;width:52px;height:52px;justify-content:center}.floating-contact>span{display:none}.contact-grain{width:25px;height:29px}}
+@media(max-width:650px){.selection{padding-right:42px}.autoplay-toggle{width:34px;height:34px}.floating-contact{right:14px;bottom:max(14px,env(safe-area-inset-bottom));gap:9px;padding:11px 16px 11px 12px;border-radius:50px;min-height:52px;justify-content:center}.floating-contact>span{display:block;font-size:12px}.contact-grain{width:25px;height:29px}}
 @media(prefers-reduced-motion:reduce){.autoplay-toggle,.floating-contact{transition:none}.floating-contact:hover{transform:none}}
 .exhibit{bottom:110px}@media(max-width:650px){.exhibit{bottom:88px}}
