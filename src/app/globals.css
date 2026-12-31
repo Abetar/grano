@@ -29,3 +29,16 @@ header{animation:grano-enter .9s cubic-bezier(.22,1,.36,1) .1s both}
 .menu-label{animation:grano-enter .5s cubic-bezier(.22,1,.36,1) both}
 .menu-items article{animation:grano-enter .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--row)*35ms)}
 @media(prefers-reduced-motion:reduce){.load-line{display:none}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+.selection{position:relative;padding-right:44px}
+.autoplay-toggle{position:absolute;right:0;top:0;display:grid;place-items:center;width:36px;height:36px;border:1px solid #dbc59b70;border-radius:50%;background:#17130f40;color:#e5d3ad;transition:background .25s,border-color .25s}
+.autoplay-toggle:hover{background:#dac59b20;border-color:#dac59b}
+.autoplay-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.floating-contact{position:fixed;z-index:15;right:25px;bottom:max(24px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;padding:14px 20px 14px 15px;border:1px solid #bca17190;border-radius:50px;background:#231d16;color:#efdfbe;box-shadow:0 6px 25px #0002;transition:transform .25s,background .25s}
+.floating-contact:hover{transform:translateY(-3px);background:#3c3021}
+.contact-grain{width:27px;height:32px;fill:#c5ab76;transform:rotate(16deg)}
+.contact-grain path:last-child{fill:none;stroke:#231d16;stroke-width:2;stroke-linecap:round}
+.floating-contact>span{font-size:13px;line-height:1.4}.floating-contact>span>span{display:block;font-size:10px;color:#c5b496}
+@media(max-width:650px){.selection{padding-right:42px}.autoplay-toggle{width:34px;height:34px}.floating-contact{right:14px;bottom:max(14px,env(safe-area-inset-bottom));padding:12px;border-radius:50%;width:52px;height:52px;justify-content:center}.floating-contact>span{display:none}.contact-grain{width:25px;height:29px}}
+@media(prefers-reduced-motion:reduce){.autoplay-toggle,.floating-contact{transition:none}.floating-contact:hover{transform:none}}
+.exhibit{bottom:110px}@media(max-width:650px){.exhibit{bottom:88px}}
